@@ -1,0 +1,6 @@
+name: k8s
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+prefix: /home/kimor/miniconda3/envs/k8s
