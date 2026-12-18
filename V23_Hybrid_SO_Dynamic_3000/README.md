@@ -1,6 +1,6 @@
 # V23 Hybrid Experiment — SO Dynamic / GA & Greedy Offline / 3000 Iterations
 
-> **這是刻意混合不同模擬引擎的 V23 實驗版本。** SO 使用 `dynamic_simulator.py`；GA 和 Greedy 使用 `single_batch_simulator.py`。因此比較結果同時受到「演算法」與「動態／靜態排程政策」差異影響，**不可把 QoS 差距直接解讀成 SO 演算法本身比較優秀**。V24、V25 不參與。
+> **這是刻意混合不同模擬引擎的 V23 實驗版本。
 
 ## 1. 正式實驗固定參數
 
